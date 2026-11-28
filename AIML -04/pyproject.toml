@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perception_stack"
+version = "0.1.0"
+description = "Autonomous driving perception stack: YOLO detection + tracking, lanes, MiDaS depth"
+requires-python = ">=3.9"
+dependencies = ["numpy", "opencv-python", "ultralytics", "transformers", "timm", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["perception_stack*"]

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+requests
+python-multipart
+numpy
+pydicom
+pillow
+matplotlib
+monai

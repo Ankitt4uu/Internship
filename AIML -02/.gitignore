@@ -1,0 +1,16 @@
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/synthetic/
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/labels.csv
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.venv/
+.pytest_cache/
+*.db
+artifacts/
+mlruns/

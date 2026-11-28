@@ -1,0 +1,19 @@
+# Local Python virtual environments & caches (required to ignore)
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node & frontend build artifacts
+node_modules/
+dist/
+
+# Secrets, local databases & OS metadata
+.env
+.env.*
+*.db
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+services:
+  orthanc:
+    image: orthancteam/orthanc
+    environment:
+      ORTHANC__NAME: MedImgAI
+      ORTHANC__AUTHENTICATION_ENABLED: "true"
+      ORTHANC__REGISTERED_USERS: '{"orthanc": "orthanc"}'
+      ORTHANC__DICOM_AET: MEDIMG
+    ports: ["8042:8042", "4242:4242"]
+    volumes: ["orthanc-data:/var/lib/orthanc/db"]
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      ORTHANC_URL: http://orthanc:8042
+      ORTHANC_USER: orthanc
+      ORTHANC_PASS: orthanc
+      DB_PATH: /data/app.db
+    volumes: ["app-data:/data", "./models:/app/models"]
+    depends_on: [orthanc]
+    ports: ["8000:8000"]
+  frontend:
+    build: ./frontend
+    ports: ["3000:80"]
+    depends_on: [backend]
+volumes:
+  orthanc-data:
+  app-data:

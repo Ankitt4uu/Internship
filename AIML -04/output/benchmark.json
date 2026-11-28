@@ -1,0 +1,32 @@
+[
+  {
+    "model": "best.pt",
+    "size_mb": 18.26,
+    "inference_ms": 7.69,
+    "mean_e2e_ms": 12.09,
+    "p50_ms": 11.87,
+    "p95_ms": 13.87,
+    "fps": 82.7,
+    "speedup": "1.00x"
+  },
+  {
+    "model": "best.onnx",
+    "size_mb": 36.18,
+    "inference_ms": 9.48,
+    "mean_e2e_ms": 14.78,
+    "p50_ms": 14.53,
+    "p95_ms": 16.31,
+    "fps": 67.7,
+    "speedup": "0.82x"
+  },
+  {
+    "model": "best.engine",
+    "size_mb": 91.46,
+    "inference_ms": 2.59,
+    "mean_e2e_ms": 8.6,
+    "p50_ms": 8.56,
+    "p95_ms": 9.17,
+    "fps": 116.2,
+    "speedup": "1.41x"
+  }
+]

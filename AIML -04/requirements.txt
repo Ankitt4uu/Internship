@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+numpy
+transformers
+timm
+matplotlib
+wandb
+onnx
+onnxruntime-gpu
+pytest

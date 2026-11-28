@@ -1,0 +1,14 @@
+stages:
+  train_cls:
+    cmd: python -m ml.train_cls --csv data/processed/labels.csv --img-root data/raw --epochs 15
+    deps: [ml/train_cls.py, ml/datasets.py, data/processed/labels.csv]
+    outs: [models/cls.pt, models/val_logits.npz]
+  calibrate:
+    cmd: python -m ml.calibrate --logits models/val_logits.npz
+    deps: [ml/calibrate.py, models/val_logits.npz]
+    outs: [models/calibration.json]
+    metrics: [models/calibration_metrics.json]
+  evaluate:
+    cmd: python -m ml.evaluate --csv data/processed/labels.csv --img-root data/raw
+    deps: [ml/evaluate.py, models/cls.pt, models/calibration.json]
+    metrics: [models/eval_metrics.json]

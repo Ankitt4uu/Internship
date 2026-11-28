@@ -1,0 +1,39 @@
+{
+  "overall": {
+    "Atelectasis": 0.5846153846153846,
+    "Cardiomegaly": 0.7142857142857143,
+    "Consolidation": 0.4,
+    "Edema": 0.1875,
+    "Pleural Effusion": 0.39999999999999997
+  },
+  "subgroups": {
+    "sex=M": {
+      "Atelectasis": 0.7,
+      "Cardiomegaly": 1.0,
+      "Consolidation": 0.6,
+      "Edema": 0.18181818181818177,
+      "Pleural Effusion": 0.4814814814814815
+    },
+    "sex=F": {
+      "Atelectasis": 0.22222222222222224,
+      "Cardiomegaly": 0.5,
+      "Consolidation": 0.0,
+      "Edema": 0.19999999999999996,
+      "Pleural Effusion": 0.125
+    },
+    "view=PA": {
+      "Atelectasis": 0.5555555555555556,
+      "Cardiomegaly": 0.0,
+      "Consolidation": 0.875,
+      "Edema": 0.1428571428571429,
+      "Pleural Effusion": 0.4285714285714286
+    },
+    "view=AP": {
+      "Atelectasis": 0.6428571428571428,
+      "Cardiomegaly": 1.0,
+      "Consolidation": 0.14285714285714285,
+      "Edema": null,
+      "Pleural Effusion": 0.3888888888888889
+    }
+  }
+}
