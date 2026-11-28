@@ -1,3 +1,6 @@
+# Local backup folder for ignored files (kept local, not uploaded to GitHub)
+ignored_files/
+
 # Local Python virtual environments & caches (required to ignore)
 .venv/
 __pycache__/
